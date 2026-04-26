@@ -1,0 +1,65 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Update Student</title>
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/home/index">Students</a>
+
+            <div class="collapse navbar-collapse show">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/home/index">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about/index">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4" style="max-width: 480px;">
+        <h2>Update student</h2>
+        <p class="text-muted">Edit the selected record and save the changes.</p>
+
+        <form method="post" action="/home/update" class="mt-3">
+            <input type="hidden" name="Id" value="{{Id}}" />
+
+            <div class="mb-3">
+                <label for="FacultyNumber" class="form-label">Faculty Number</label>
+                <input type="text" class="form-control" id="FacultyNumber"
+                       name="FacultyNumber" value="{{FacultyNumber}}" required />
+            </div>
+
+            <div class="mb-3">
+                <label for="FirstName" class="form-label">First name</label>
+                <input type="text" class="form-control" id="FirstName"
+                       name="FirstName" value="{{FirstName}}" required />
+            </div>
+
+            <div class="mb-3">
+                <label for="LastName" class="form-label">Last name</label>
+                <input type="text" class="form-control" id="LastName"
+                       name="LastName" value="{{LastName}}" required />
+            </div>
+
+            <div class="mb-3">
+                <label for="Age" class="form-label">Age</label>
+                <input type="number" class="form-control" id="Age"
+                       name="Age" value="{{Age}}" required />
+            </div>
+
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-primary flex-grow-1">Save changes</button>
+                <a href="/home/index" class="btn btn-outline-secondary flex-grow-1">Cancel</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

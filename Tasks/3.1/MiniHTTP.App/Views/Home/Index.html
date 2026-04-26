@@ -1,0 +1,78 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Students – Home</title>
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/home/index">Students</a>
+
+            <div class="collapse navbar-collapse show">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/home/index">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about/index">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2>Students</h2>
+            <!-- This matches the "+ Create" button in the tutorial UI -->
+            <button type="submit" form="createForm" class="btn btn-primary">
+                + Create
+            </button>
+        </div>
+
+        <!-- Create student form (inline, like in the tutorial) -->
+        <form id="createForm" method="post" action="/home/create" class="row g-3 mb-4">
+            <div class="col-md-3">
+                <label for="FacultyNumber" class="form-label">Faculty Number</label>
+                <input type="text" class="form-control" id="FacultyNumber" name="FacultyNumber" required />
+            </div>
+
+            <div class="col-md-3">
+                <label for="FirstName" class="form-label">First name</label>
+                <input type="text" class="form-control" id="FirstName" name="FirstName" required />
+            </div>
+
+            <div class="col-md-3">
+                <label for="LastName" class="form-label">Last name</label>
+                <input type="text" class="form-control" id="LastName" name="LastName" required />
+            </div>
+
+            <div class="col-md-3">
+                <label for="Age" class="form-label">Age</label>
+                <input type="number" class="form-control" id="Age" name="Age" min="1" required />
+            </div>
+        </form>
+
+        <!-- Table like in the example (important: keep <!--ROWS--> ) -->
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th style="width: 8%">Id</th>
+                    <th style="width: 18%">Faculty #</th>
+                    <th style="width: 18%">First name</th>
+                    <th style="width: 18%">Last name</th>
+                    <th style="width: 10%">Age</th>
+                    <th style="width: 18%">Operations</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!--ROWS-->
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

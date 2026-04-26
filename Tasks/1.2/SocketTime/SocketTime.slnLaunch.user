@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "TimeServer\\TimeServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TimeClient\\TimeClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

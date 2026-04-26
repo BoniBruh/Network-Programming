@@ -1,0 +1,42 @@
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.exe
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.deps.json
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.runtimeconfig.json
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.dll
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.pdb
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.AssemblyInfoInputs.cache
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.AssemblyInfo.cs
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.csproj.CoreCompileInputs.cache
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.dll
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\obj\Debug\net8.0\refint\SocketServer.dll
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.pdb
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.genruntimeconfig.cache
+C:\Users\bonib\Desktop\1.1\ChatServer\SocketServer\obj\Debug\net8.0\ref\SocketServer.dll
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.exe
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.deps.json
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.runtimeconfig.json
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.dll
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.pdb
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.AssemblyInfoInputs.cache
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.AssemblyInfo.cs
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.csproj.CoreCompileInputs.cache
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.dll
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\obj\Debug\net8.0\refint\SocketServer.dll
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.pdb
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.genruntimeconfig.cache
+C:\Users\bonib\Desktop\Мрежово програмиране\1.1\ChatServer\SocketServer\obj\Debug\net8.0\ref\SocketServer.dll
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.exe
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.deps.json
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.runtimeconfig.json
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.dll
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\bin\Debug\net8.0\SocketServer.pdb
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.AssemblyInfoInputs.cache
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.AssemblyInfo.cs
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.csproj.CoreCompileInputs.cache
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.dll
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\obj\Debug\net8.0\refint\SocketServer.dll
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.pdb
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\obj\Debug\net8.0\SocketServer.genruntimeconfig.cache
+C:\Users\bonib\Desktop\Tasks\1.1\ChatServer\SocketServer\obj\Debug\net8.0\ref\SocketServer.dll

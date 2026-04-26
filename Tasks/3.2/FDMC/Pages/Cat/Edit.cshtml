@@ -1,0 +1,39 @@
+﻿@page "{id:int}"
+@model FDMC.Pages.Cat.EditModel
+@{
+    ViewData["Title"] = "Edit Cat";
+}
+
+<h1>Edit Cat</h1>
+<hr />
+
+<form method="post">
+    <input type="hidden" asp-for="Cat.Id" />
+
+    <div class="mb-3">
+        <label asp-for="Cat.Name" class="form-label"></label>
+        <input asp-for="Cat.Name" class="form-control" />
+        <span asp-validation-for="Cat.Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Cat.Age" class="form-label"></label>
+        <input asp-for="Cat.Age" class="form-control" />
+        <span asp-validation-for="Cat.Age" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Cat.Breed" class="form-label"></label>
+        <input asp-for="Cat.Breed" class="form-control" />
+        <span asp-validation-for="Cat.Breed" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Cat.ImageUrl" class="form-label"></label>
+        <input asp-for="Cat.ImageUrl" class="form-control" />
+        <span asp-validation-for="Cat.ImageUrl" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-page="Index" class="btn btn-secondary ms-1">Back to List</a>
+</form>

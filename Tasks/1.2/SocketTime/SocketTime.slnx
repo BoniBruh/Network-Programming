@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TimeClient/TimeClient.csproj" />
+  <Project Path="TimeServer/TimeServer.csproj" />
+</Solution>
